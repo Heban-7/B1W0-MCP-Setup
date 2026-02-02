@@ -18,7 +18,7 @@ This repository contains my submission for the TRP1 AI Content Generation Challe
 ## Quick Links
 
 - [Full Submission Report](SUBMISSION.md)
-- YouTube Links: _(Add your YouTube video links here after uploading)_
+- YouTube Links:
 
 ## Note
 
