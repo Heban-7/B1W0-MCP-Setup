@@ -1,0 +1,15 @@
+.venv/
+.env
+
+# Exclude the challenge codebase (cloned repo)
+trp1-ai-artist/
+
+# Exclude generated media files (too large for git)
+exports/
+output/
+*.wav
+*.mp3
+*.mp4
+
+# Keep submission artifacts
+!submission-artifacts/
