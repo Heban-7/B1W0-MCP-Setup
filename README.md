@@ -5,6 +5,7 @@ This repository contains my submission for the TRP1 AI Content Generation Challe
 ## Contents
 
 - **`SUBMISSION.md`** - Complete submission report with:
+
   - Environment setup documentation
   - Codebase exploration and architecture analysis
   - Content generation commands and logs
@@ -17,7 +18,7 @@ This repository contains my submission for the TRP1 AI Content Generation Challe
 ## Quick Links
 
 - [Full Submission Report](SUBMISSION.md)
-- YouTube Links: *(Add your YouTube video links here after uploading)*
+- YouTube Links: _(Add your YouTube video links here after uploading)_
 
 ## Note
 
